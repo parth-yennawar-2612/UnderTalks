@@ -1,0 +1,227 @@
+{
+  "accounts": {
+    "parthyennawar944@gmail.com": {
+      "sub": "dev-6f9101fd6b8e3689",
+      "email": "parthyennawar944@gmail.com",
+      "name": "Parth Yennawar",
+      "passwordHash": "4da4f393a117a7ef331f40c7f600372f:21f05eeeb995a869fe310ef7c410d5083ff37497bdabaaa9b701dec9a8459c716b8a43c43664b40938a847dcf696dbd663bb4a2ff4d40a46f38883a4b690502b",
+      "createdAt": "2026-12-08T06:23:54.974Z",
+      "updatedAt": "2026-12-10T05:47:28.979Z"
+    },
+    "parthyennawar34@gmail.com": {
+      "sub": "acct-771af959b39ea2ce",
+      "email": "parthyennawar34@gmail.com",
+      "name": "Parth Yennawar",
+      "passwordHash": "c21bc0775579cdceb60003db695b50bf:a5e65419b85f50992e0d7df5da204f4c24de2a6f6aee9a4a275ddaa26539d6f2337b10ef35339dfc28ba64ceacc768278f797c919d994f24f51212e4745882a3",
+      "createdAt": "2026-12-08T06:27:41.004Z"
+    }
+  },
+  "blockedUsers": {},
+  "siteConfig": {
+    "title": "Undertalks",
+    "subtitle": "College Rooms & Student Hub",
+    "announcement": "",
+    "allowRegistration": true,
+    "lockdownMode": false
+  },
+  "tagCatalog": [
+    {
+      "id": "tag-room-creator",
+      "name": "Creator",
+      "scope": "room",
+      "color": "#eab949",
+      "emoji": "👑",
+      "isSystem": true
+    },
+    {
+      "id": "tag-room-leader",
+      "name": "Leader",
+      "scope": "room",
+      "color": "#3b82f6",
+      "emoji": "🛡️",
+      "isSystem": true
+    },
+    {
+      "id": "tag-room-moderator",
+      "name": "Moderator",
+      "scope": "room",
+      "color": "#0d9488",
+      "emoji": "⚡",
+      "isSystem": true
+    },
+    {
+      "id": "tag-room-contributor",
+      "name": "Contributor",
+      "scope": "room",
+      "color": "#8b5cf6",
+      "emoji": "✨",
+      "isSystem": true
+    },
+    {
+      "id": "tag-room-participant",
+      "name": "Participant",
+      "scope": "room",
+      "color": "#64748b",
+      "emoji": "💬",
+      "isSystem": true
+    },
+    {
+      "id": "tag-site-royal-host",
+      "name": "Royal Host",
+      "scope": "site",
+      "color": "#eab949",
+      "emoji": "👑",
+      "isSystem": true
+    },
+    {
+      "id": "tag-site-ambassador",
+      "name": "Campus Ambassador",
+      "scope": "site",
+      "color": "#2563eb",
+      "emoji": "🌟",
+      "isSystem": true
+    },
+    {
+      "id": "tag-site-mentor",
+      "name": "Mentor",
+      "scope": "site",
+      "color": "#059669",
+      "emoji": "🎓",
+      "isSystem": true
+    },
+    {
+      "id": "tag-site-top-helper",
+      "name": "Top Helper",
+      "color": "#e11d48",
+      "scope": "site",
+      "emoji": "🔥",
+      "isSystem": true
+    },
+    {
+      "id": "tag-site-verified",
+      "name": "Verified Member",
+      "scope": "site",
+      "color": "#0d9488",
+      "emoji": "✔",
+      "isSystem": true
+    },
+    {
+      "id": "tag-site-vip",
+      "name": "VIP Scholar",
+      "scope": "site",
+      "color": "#7c3aed",
+      "emoji": "💎",
+      "isSystem": true
+    }
+  ],
+  "userSiteTags": {},
+  "rooms": [
+    {
+      "id": "room-1796887509911-865",
+      "name": "Dr. D. Y. Patil College of Engineering and Innovation",
+      "code": "DYPCOEI",
+      "campusTag": "Varale, Talegaon Dabhade",
+      "charter": "Interact with the seniors and your classmates for discussion notes and suggestions as well",
+      "hostEmail": "parthyennawar944@gmail.com",
+      "hostName": "Parth Yennawar",
+      "passwordHash": "cb156c5697ae049dfb81973859b24436:a033df24c60cc86a2b207b41e117f6785c5ada855e945177d868c7ee0efe4046625a19865e15ef2cff8a6d699302d238f3857975b93548da0a60d664419f48e4",
+      "passwordVersion": 1,
+      "qrSecret": "7b5ea8d92a6725040d17a624bbb16928",
+      "qrVersion": 1,
+      "members": {
+        "parthyennawar944@gmail.com": {
+          "joinedAt": "2026-12-10T07:25:10.081Z",
+          "passwordVersion": 1,
+          "joinedVia": "creator"
+        }
+      },
+      "bannedEmails": {},
+      "hostOnlyLock": false,
+      "createdAt": "2026-12-10T07:25:10.081Z",
+      "userTags": {},
+      "tagCatalog": []
+    }
+  ],
+  "tips": [],
+  "messages": [
+    {
+      "id": "msg-1796887510081",
+      "roomId": "room-1796887509911-865",
+      "author": "Parth Yennawar",
+      "authorEmail": "parthyennawar944@gmail.com",
+      "role": "Host",
+      "tag": "Heads Up",
+      "text": "Welcome to Dr. D. Y. Patil College of Engineering and Innovation's secure college room! Share opinions in Behaviour, post Normal or Private faculty gossip, and upload/download year-wise Notes.",
+      "time": "Just now"
+    }
+  ],
+  "profiles": {
+    "parthyennawar944@gmail.com": {
+      "sub": "dev-6f9101fd6b8e3689",
+      "displayName": "Parth Yennawar",
+      "handle": "iyk_parth",
+      "college": "DYPCOEI",
+      "branch": "Computer Engineering",
+      "year": "1st Year",
+      "role": "Host",
+      "hostelOrCity": "",
+      "bio": "",
+      "interests": [],
+      "avatarColor": "#1d4ed8",
+      "avatarEmoji": "",
+      "picture": "",
+      "updatedAt": "2026-12-10T05:46:57.416Z",
+      "phoneNumber": "+91 7755918372"
+    },
+    "parthyennawar34@gmail.com": {
+      "sub": "acct-771af959b39ea2ce",
+      "displayName": "Parth Yennawar",
+      "handle": "",
+      "college": "",
+      "branch": "",
+      "phoneNumber": "",
+      "year": "1st Year",
+      "role": "Fresher",
+      "hostelOrCity": "",
+      "bio": "",
+      "interests": [],
+      "avatarColor": "#c84b31",
+      "avatarEmoji": "",
+      "picture": "",
+      "updatedAt": "2026-12-08T06:27:41.010Z"
+    }
+  },
+  "settings": {
+    "parthyennawar944@gmail.com": {
+      "theme": "light",
+      "defaultRole": "Fresher",
+      "defaultTag": "Fresher Question",
+      "compactMode": false,
+      "showCollegePublic": true,
+      "showStatsPublic": true
+    },
+    "parthyennawar34@gmail.com": {
+      "theme": "light",
+      "defaultRole": "Fresher",
+      "defaultTag": "Fresher Question",
+      "compactMode": false,
+      "showCollegePublic": true,
+      "showStatsPublic": true
+    }
+  },
+  "tipUpvotes": {},
+  "msgUpvotes": {},
+  "tipReplies": {},
+  "msgReplies": {},
+  "behaviourPosts": [],
+  "behaviourUpvotes": {},
+  "behaviourReplies": {},
+  "facultySections": [],
+  "facultyPosts": [],
+  "facultyUpvotes": {},
+  "facultyReplies": {},
+  "notes": [],
+  "chatInvites": [],
+  "chatThreads": [],
+  "chatMessages": []
+}
